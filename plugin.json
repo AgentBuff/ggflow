@@ -1,0 +1,16 @@
+{
+  "name": "ggflow",
+  "displayName": "GGFlow",
+  "version": "1.0.0",
+  "description": "GGFlow for Antigravity on Mac. Continuous Google Flow queue workspace, Flow Music studio, video cinema monitor, and budget-capped Agent automation (flow_credits_generate) over regular Chrome with native Accessibility control. Also supports local RGBA layers, SVG editing, timeline clips, and workflow packs.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "AgentBuff",
+    "url": "https://github.com/AgentBuff/ggflow"
+  },
+  "suggestedPrompts": [
+    "Open GGFlow so I can use my Google Flow credits and queue images or videos.",
+    "Open this image in GGFlow to work with layers and animation",
+    "Open the GGFlow timeline to edit my video clips"
+  ]
+}
